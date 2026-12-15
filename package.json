@@ -1,0 +1,48 @@
+{
+  "name": "n8n-nodes-dynonode-eu-compliance",
+  "version": "1.0.0",
+  "description": "Official DynoNode EU Compliance, Peppol BIS 3.0 UBL Validator & FinOps n8n Community Node (0-dependency deterministic EU checks + optional Pro API key)",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "eu-compliance",
+    "wcag",
+    "eaa",
+    "peppol",
+    "ubl",
+    "ai-act",
+    "finops"
+  ],
+  "license": "MIT",
+  "homepage": "https://wcag.dynonode.com",
+  "author": {
+    "name": "Toxic Dreams Engineering (DynoNode)",
+    "email": "support@dynonode.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toxicdreamsnederland/n8n-nodes-dynonode-eu-compliance.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint nodes credentials",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/DynoNodeApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/DynoNodeEuCompliance/DynoNodeEuCompliance.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "^1.70.0",
+    "typescript": "^5.6.0"
+  }
+}
